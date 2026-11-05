@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Monogram">
+  <rect width="64" height="64" rx="15" fill="#17171A"/>
+  <path d="M15 21l7.5 23L30 28l7.5 16L45 21" fill="none" stroke="#FAF9F7" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="47" cy="20" r="3.6" fill="#B2502A"/>
+</svg>
