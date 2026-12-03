@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -17,9 +17,7 @@
         padding: 5px 2px 2px 2px;
       }
       body {
-        /* background-color: rgb(56, 56, 59); */
-        /* color: white; */
-        padding: 0px 15px;
+        padding: 10px;
       }
       header h1 {
         text-align: center;
@@ -31,12 +29,10 @@
         font-size: 16px;
       }
       header {
-        /* margin: 0px 0px 15px 0px; */
+        margin: 0px 0px 0px 0px;
       }
-      aside,
-      section,
-      main {
-        margin-bottom: 5px;
+      section {
+        margin-bottom: 15px;
       }
       aside h1,
       section h1,
@@ -46,8 +42,7 @@
       }
       aside h1 {
         border-left: 10px solid grey;
-        color: rgb(82, 156, 202);
-        border-bottom: 1px solid;
+        background: #eee;
         padding: 2px 0px 2px 10px;
         font-size: 20px;
       }
@@ -56,10 +51,18 @@
         margin-left: 30px;
         font-size: 15px;
       }
+      main {
+        margin-bottom: 0px;
+      }
+      .ability {
+        margin-bottom: 2px;
+      }
+      .experience {
+        margin-bottom: 2px;
+      }
       section h1 {
         border-left: 10px solid grey;
-        color: rgb(82, 156, 202);
-        border-bottom: 1px solid;
+        background: #eee;
         padding: 2px 0px 2px 10px;
         font-size: 20px;
       }
@@ -77,8 +80,7 @@
       }
       main h1 {
         border-left: 10px solid grey;
-        color: rgb(82, 156, 202);
-        border-bottom: 1px solid;
+        background: #eee;
         padding: 2px 0px 2px 10px;
         font-size: 20px;
       }
@@ -97,8 +99,7 @@
       }
       footer h1 {
         border-left: 10px solid grey;
-        color: rgb(82, 156, 202);
-        border-bottom: 1px solid;
+        background: #eee;
         padding: 2px 0px 2px 10px;
         font-size: 20px;
       }
@@ -114,203 +115,242 @@
   <body>
     <header>
       <h1>Alex Wang</h1>
-      <h2>18447073846 | hai@zer0fire.me | Chengdu, China</h2>
+      <h2>
+        18447073846 | hai@zer0fire.me | https://blog.zer0fire.me/resume/en
+      </h2>
+      <h2>Senior Software Developer</h2>
     </header>
     <aside class="ability">
       <h1>Skills</h1>
       <div class="container">
         <div class="item">
-          Familiar with native JavaScript, understand prototype, closure,
-          higher-order, asynchronous etc., familiar with ES new features,
-          familiar with using TypeScript to write programs.
+          Proficient in native JavaScript with deep understanding of prototypes,
+          closures, higher-order functions, and asynchronous patterns.
+          Experienced with ES new features and advanced TypeScript usage
+          including type constraints.
         </div>
         <div class="item">
-          Familiar with the use of React, Redux and React-Router.
+          Proficient in React.js, Next.js and other modern frameworks.
+          Experienced with Hooks, Concurrent Mode, i18n integration, and SSR
+          implementation.
         </div>
         <div class="item">
-          Familiar with using Git, familiar with using ESLint and Prettier code
-          specifications.
+          Experienced with Vibe Coding and AI Agent tools such as Codex and
+          Kiro. Skilled in writing and modifying Skills and Agent.md
+          configurations.
         </div>
         <div class="item">
-          Familiar with Sass, Less, familiar with Babel to compile code.
+          Experienced with collaborative Git development and Git Hooks.
+          Proficient with code quality tools like ESLint and Prettier.
         </div>
         <div class="item">
-          Familiar with the mechanism of HTTP protocol, common request headers,
-          etc., familiar with common browser resource caching strategies.
+          Proficient with front-end toolchains including Webpack and Vite.
+          Experienced with project monitoring, tracing, debugging, and code
+          compression.
         </div>
         <div class="item">
-          Familiar with the responsive layout, flexible layout, percentage
-          adaptive layout.
+          Solid understanding of computer networking fundamentals, HTTP/HTTPS
+          protocols, common headers, and browser resource caching strategies.
         </div>
       </div>
     </aside>
     <section class="experience">
       <h1>Experience</h1>
       <div class="container">
-        <h2>MEXC Team (Vernotech Limited)</h2>
+        <h2>Mexc Trading Exchange - Vernotech Limited</h2>
         <h3>2024.09 - 2026.06</h3>
       </div>
-      <div>Full-Stack & AI Agent Developer</div>
+      <div>Full-Stack & AI Agent Developer, Web Development Team</div>
       <div class="container">
-        <h2>Spark Education Group,</h2>
-        <h3>11/2020 - 08/2024</h3>
+        <h2>Spark Education Group</h2>
+        <h3>2020.11 - 2024.08</h3>
       </div>
-      <div>Front-end Developer</div>
+      <div>Software Developer, VS Courseware and Platform Development Team</div>
       <div class="container">
-        <h2>Beijing Hank-Times Group</h2>
-        <h3>05/2019 - 10/2020</h3>
+        <h2>Beijing Hank-Times Technology Co., Ltd.</h2>
+        <h3>2019.05 - 2020.10</h3>
       </div>
-      <div>Front-end Developer</div>
+      <div>Software Developer, E-commerce Platform Development Team</div>
       <div class="container">
-        <h2>Inner Mongolia YunKe Data Group</h2>
-        <h3>05/2018 - 04/2019</h3>
+        <h2>Inner Mongolia YunKe Data Co., Ltd.</h2>
+        <h3>2018.05 - 2019.04</h3>
       </div>
-      <div>Front-end Developer</div>
+      <div>Software Developer, Research and Development Team</div>
     </section>
     <main>
       <h1>Projects</h1>
       <div class="project">
-        <h2>Game Dreamworks Platform</h2>
+        <h2>Operation-Web</h2>
         <h3>Project Description:</h3>
         <div class="description">
-          This project is a low-code development platform for developing.
-          courseware games, which allows teachers to customize existing.
-          courseware game templates.
+          An internal rich-text email platform that enables users to build
+          activity web pages securely while supporting diverse text formatting
+          options for email editing.
         </div>
         <h3>Technology Stack:</h3>
         <div class="description">
-          Developed by React + Ant Design + redux-toolkit, and uses Cocos for
-          visual layer to handle basic drag and drop.
+          Developed with React and Ant Design. Rich-text functionality initially
+          used Jodit Editor, later upgraded to TipTap for comprehensive
+          improvements.
         </div>
         <h3>Responsible content:</h3>
         <div class="description">
-          Participated in the low-code project page development.
+          Participated in developing rich-text feature pages and deep-dived into
+          rich-text editor functionality alignment and migration.
         </div>
         <div class="description">
-          Developed and extended the basic drag and drop component library.
+          Led the implementation of multi-user collaborative writing service,
+          maintained related services, and developed new features.
         </div>
         <div class="description">
-          Responsible for developing the low-code modules and templates for the
-          teachers.
-        </div>
-        <div class="description">
-          Integrated sentry to monitor the front-end page quality.
+          Integrated Sentry to monitor front-end page quality, collecting and
+          alerting on user errors.
         </div>
         <h3>Project difficulties:</h3>
         <div class="description">
-          How to abstract the drag and drop library.
+          How to integrate and extend rich-text editors to align formatting with
+          Feishu (Lark) documents.
         </div>
         <div class="description">
-          How to embed the Cocos engine into the web page and connected it to a
-          custom material library.
+          How to integrate PostgreSQL backend and build collaborative writing
+          service with related feature maintenance.
         </div>
-        <div class="description">How to integrate data tracking.</div>
         <div class="description">
-          How to integrate sentry platform to report and fix bugs.
+          How to integrate Sentry platform for bug tracking and reporting.
         </div>
         <h3>Project results:</h3>
         <div class="description">
-          Allowing users to use Cocos-related engine capabilities on the web
-          page.
+          Embedded and extended TipTap framework with Feishu's
+          auto-link-conversion feature, aligning approximately 15 features with
+          Feishu document format.
         </div>
         <div class="description">
-          Abstracted a set of drag and drop libraries, used as infrastructure.
+          Implemented AI-assisted editing tools mimicking mainstream editors,
+          improving operations team email and copywriting efficiency by
+          approximately 50% with high user satisfaction.
         </div>
-        <div class="description">Reduced the time to locate bugs.</div>
+        <div class="description">
+          Reduced bug investigation time by approximately 50% compared to direct
+          bug reporting, while proactively resolving unreported bugs before they
+          impact business.
+        </div>
       </div>
       <div class="project">
         <h2>Game Factory Platform</h2>
         <h3>Project Description:</h3>
         <div class="description">
-          A supporting tool platform for producing, mainly for the convenience
-          of developing Cocos game engine plugins.
+          A low-code development platform for creating courseware games,
+          allowing teachers to perform secondary development using game
+          materials and quickly assemble courseware.
         </div>
         <h3>Technology Stack:</h3>
         <div class="description">
-          Developed by React + Ant Design + redux-toolkit, use Cocos Plugin and
-          Electron API.
+          Developed with React, Ant Design, and redux-toolkit for state
+          management. Cocos used as the visual layer for handling basic
+          drag-and-drop functionality.
         </div>
         <h3>Responsible content:</h3>
         <div class="description">
-          Develop Cocos plugin tools and platform pages.
+          Participated in low-code platform page development.
         </div>
-        <div class="description">Develop the extension of Cocos editor.</div>
-        <div class="description">Develop the plugin's scaffolding.</div>
+        <div class="description">
+          Performed secondary development and feature extension on the basic
+          drag-and-drop component library.
+        </div>
+        <div class="description">
+          Responsible for developing low-code modules and templates for
+          teachers.
+        </div>
+        <div class="description">
+          Integrated Sentry to monitor front-end page quality.
+        </div>
         <h3>Project difficulties:</h3>
         <div class="description">
-          Cocos internal Plugin cannot import front-end projects, cannot use npm
-          and other libraries or frameworks.
+          How to abstract the drag-and-drop library with proper extension
+          capabilities.
         </div>
         <div class="description">
-          Cocos Editor Plugin cannot be directly debugged.
+          How to embed the Cocos engine into web pages while connecting to
+          custom material libraries.
         </div>
         <div class="description">
-          How to use Electron and Cocos API to collect local resource.
+          How to integrate data tracking to monitor material usage frequency.
         </div>
-        <div class="description">How to improve the scaffolding function</div>
+        <div class="description">
+          How to integrate Sentry platform for bug tracking and reporting.
+        </div>
         <h3>Project results:</h3>
         <div class="description">
-          Use iframe to introduce the platform front-end project in the Cocos
-          plugin.
+          Successfully embedded Cocos into the browser, enabling users to
+          leverage Cocos engine capabilities on web pages.
         </div>
         <div class="description">
-          Use the connected graph algorithm to collect dependencies, and handle
-          some empty dependencies
+          Abstracted a reusable drag-and-drop library used as foundational
+          infrastructure across the company's low-code platform.
         </div>
         <div class="description">
-          Develop the scaffolding functions of quickly creating projects,
-          quickly accessing Cocos plugin, and starting and running plugins
-          locally.
-        </div>
-        <div class="description">
-          Put the platform debugging to the local start.
+          Reduced bug investigation time by approximately 50% compared to direct
+          bug reporting while proactively resolving unreported bugs.
         </div>
       </div>
       <div class="project">
-        <h2>Alita Management Platform</h2>
+        <h2>GameFactory Tool Platform</h2>
         <h3>Project Description:</h3>
         <div class="description">
-          Mainly used to create a background for product marketing activities,
-          provided to the e-commerce department's operations.
+          A supporting tool platform that facilitates plugin development for the
+          Cocos game engine and integrates with other tool platforms.
         </div>
         <h3>Technology Stack:</h3>
         <div class="description">
-          Developed by React + Ant Design + Redux。Use Axios as request library.
+          Developed with React, Ant Design, and redux-toolkit. Uses Cocos Plugin
+          API and Electron API.
         </div>
         <h3>Responsible content:</h3>
         <div class="description">
-          Use JSON Schema to customize rendering table
+          Developed Cocos plugin tools and corresponding platform pages.
         </div>
         <div class="description">
-          Optimize the performance of the custom rendered page
+          Participated in extending Cocos editor with integration to frontend
+          tool platform and module template platform.
         </div>
         <div class="description">
-          Manage the files uploaded by users and send them to the backend for
-          storage
+          Developed plugin publishing tools and scaffolding, integrated with
+          other team-developed tools.
         </div>
-        <div class="description">Use JWT for cross-domain authentication</div>
         <h3>Project difficulties:</h3>
         <div class="description">
-          How to use JSON Schema's custom rendering.
+          Cocos internal plugins cannot directly import frontend projects or use
+          npm and other frameworks.
         </div>
-        <div class="description">The form content is rendered too much</div>
         <div class="description">
-          The files uploaded by the user are too large and easy to interrupt
+          Limited documentation on Electron and Cocos Editor interaction; IPC
+          protocol cannot be directly debugged.
+        </div>
+        <div class="description">
+          How to leverage Electron and Cocos APIs to collect local resource
+          references.
+        </div>
+        <div class="description">
+          How to enhance scaffolding functionality for rapid template-to-plugin
+          iteration.
         </div>
         <h3>Project results:</h3>
         <div class="description">
-          Use JSON Schema to complete the ability to directly render the backend
-          data
+          Introduced the platform frontend project into Cocos plugins via
+          iframe, enabling npm project development while ensuring access to
+          Cocos Plugin API through global injection.
         </div>
         <div class="description">
-          Use virtual scrolling to optimize page performance.
+          Applied graph traversal algorithms to collect dependencies and handle
+          missing references and unused nodes.
         </div>
         <div class="description">
-          Implement large file upload, and allow large files to resume from
-          breakpoints
+          Scaffolding enables rapid project creation, quick Cocos integration,
+          and local debugging capabilities.
         </div>
         <div class="description">
-          Improve page loading efficiency by using image lazy loading
+          Localized platform debugging with scaffolding-based project creation
+          and debugging support.
         </div>
       </div>
     </main>
@@ -318,7 +358,8 @@
       <h1>Education</h1>
       <div class="container">
         <div class="description">
-          InnerMongolia University of Technology, Major Internet of Things
+          Inner Mongolia University of Technology, Bachelor of Science in
+          Internet of Things
         </div>
         <div class="description">2014.09 - 2018.07</div>
       </div>
