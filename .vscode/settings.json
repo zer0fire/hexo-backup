@@ -1,8 +1,10 @@
 {
   "liveServer.settings.port": 5501,
-  "cSpell.words": [
-    "html",
-    "css",
-    "js",
+  "cSpell.words": ["html", "css", "js"],
+  "markdown-pdf.styles": [
+    "/Users/wangmeng/Documents/learning-frontend/hexo/hexo-backup/.vscode/print.css"
+  ],
+  "markdown.styles": [
+    "/Users/wangmeng/Documents/learning-frontend/hexo/hexo-backup/.vscode/print.css"
   ]
 }

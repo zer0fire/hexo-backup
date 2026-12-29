@@ -29,18 +29,16 @@
         font-size: 16px;
       }
       header {
-        margin: 0px 0px 15px 0px;
+        margin: 0px 0px 0px 0px;
       }
-      aside,
-      section,
-      main {
+      section {
         margin-bottom: 15px;
       }
       aside h1,
       section h1,
       main h1,
       footer h1 {
-        margin-bottom: 10px;
+        margin-bottom: 5px;
       }
       aside h1 {
         border-left: 10px solid grey;
@@ -52,6 +50,15 @@
         display: list-item;
         margin-left: 30px;
         font-size: 15px;
+      }
+      main {
+        margin-bottom: 0px;
+      }
+      .ability {
+        margin-bottom: 2px;
+      }
+      .experience {
+        margin-bottom: 2px;
       }
       section h1 {
         border-left: 10px solid grey;
@@ -79,7 +86,7 @@
       }
       main .project h2 {
         font-size: 20px;
-        margin: 10px 0px 5px 0px;
+        margin: 5px 0px 5px 0px;
       }
       main .project h3 {
         font-size: 18px;
@@ -108,44 +115,49 @@
   <body>
     <header>
       <h1>王猛</h1>
-      <h2>18447073846 | hai@zer0fire.me | https://blog.zer0fire.me/resume</h2>
+      <h2>
+        18447073846 | hai@zer0fire.me | https://blog.zer0fire.me/resume/web3-cn
+      </h2>
       <h2>高级软件开发工程师</h2>
     </header>
     <aside class="ability">
       <h1>专业技能</h1>
       <div class="container">
         <div class="item">
-          熟悉原生 JavaScript，理解原型、闭包、高阶、异步等概念，熟悉 ES
-          新特性， 熟悉使用 TypeScript
-          及其高级用法，了解其基本语法和常用类型约束
+          <strong>前端工程：</strong> 熟练使用 JavaScript、TypeScript，具备
+          React、Next.js 项目架构及复杂交互组件开发经验，熟悉
+          SSR、状态管理、富文本编辑器及性能优化。
         </div>
         <div class="item">
-          熟悉 React.js、Next.js 等框架的使用，熟悉 Hooks、Concurrent Mode
-          等概念，熟悉框架接入 i18n、接入 SSR 等使用场景
+          <strong>全栈开发：</strong> 具备 Node.js、Koa 服务端开发经验，熟悉
+          RESTful API、PostgreSQL、Prisma、WebSocket 等技术。
         </div>
         <div class="item">
-          熟悉 Vibe Coding，掌握 Codex / Kiro 等 AI Agent 工具的使用，熟悉
-          Skill、Agent.md 的编写修改
+          <strong>协同系统：</strong> 具有 Yjs、Hocuspocus
+          实时协同编辑系统的搭建及维护经验，理解多人协作、状态同步等技术问题。
         </div>
         <div class="item">
-          熟悉使用 Git 协同开发，了解 Git Hooks；熟悉使用 ESLint 和 Prettier
-          等代码规范
+          <strong>AI 应用开发：</strong>
+          具有 LLM API 集成、模型服务接入、流式响应及 AI
+          辅助编辑功能开发经验，持续实践 Agent Runtime、Tool Calling、Memory 和
+          RAG。
         </div>
         <div class="item">
-          熟悉 Webpack、Vite
-          等前端工具链，熟悉对项目的监控、tracing、debugging、代码压缩
+          <strong>工程化与质量保障：</strong> 熟悉 Webpack、Vite、Docker
+          等工具，具有
+          Sentry、性能监控、Tracing、线上问题排查及工程质量治理经验。
         </div>
         <div class="item">
-          熟悉计算机网络的基本原理，熟悉 HTTP / HTTPS
-          协议的机制、常见请求头等，熟悉常见的浏览器资源缓存策略
+          日常使用 Codex、Kiro 等 AI Coding 工具，具备 Agent 辅助开发、Skill
+          编写及 AI 协同开发实践。
         </div>
       </div>
     </aside>
     <section class="experience">
       <h1>工作经历</h1>
       <div class="container">
-        <h2>Verontec Limited</h2>
-        <h3>2024.09 - 至今</h3>
+        <h2>Mexc 抹茶交易所 Verontec Limited</h2>
+        <h3>2024.09 - 2026.06</h3>
       </div>
       <div>软件（前端/全栈）开发工程师 Web研发部</div>
       <div class="container">
@@ -307,47 +319,6 @@
         <div class="description">
           将平台调试放到本地启动，可以在本地利用脚手架创建项目并调试
         </div>
-      </div>
-      <div class="project">
-        <h2>
-          Alita 活动管理平台
-          <span></span>
-        </h2>
-        <h3>项目描述：</h3>
-        <div class="description">
-          主要是用来创建商品营销活动的后台，提供给电商部门的运营，有约百人 uv
-        </div>
-        <h3>技术栈：</h3>
-        <div class="description">
-          使用 React + dva 技术栈，使用了 Ant Design 作为 UI 库。使用 Axios
-          作为请求库
-        </div>
-        <h3>负责内容：</h3>
-        <div class="description">使用 JSON Schema 自定义渲染表格</div>
-        <div class="description">对自定义渲染的页面进行一定的性能优化</div>
-        <div class="description">
-          对用户上传文件进行管理，并传送到后端进行保存
-        </div>
-        <div class="description">
-          使用JWT 进行跨域认证，让用户可以访问到非核心内容
-        </div>
-        <h3>项目难点：</h3>
-        <div class="description">
-          如何使用 JSON Schema 的自定义渲染，让后端的数据直接渲染成表格
-        </div>
-        <div class="description">表格内容渲染过多，拖慢加载速度和用户交互</div>
-        <div class="description">用户上传的文件过大，上传也容易中断</div>
-        <h3>项目成果：</h3>
-        <div class="description">
-          使用JSON Schema 完成了把后端数据直接渲染成对应表格的能力
-        </div>
-        <div class="description">
-          页面使用虚拟滚动优化页面性能，让渲染出的表单更快速打开
-        </div>
-        <div class="description">
-          实现了大文件上传，并且可以让大文件断点续传
-        </div>
-        <div class="description">使用图片懒加载提高页面加载效率</div>
       </div>
     </main>
     <footer>

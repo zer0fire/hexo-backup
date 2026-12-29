@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f7f4" />
+    <meta
+      name="description"
+      content="王猛（Alex Wang），高级软件开发工程师。专注全栈工程实践、低代码平台和开发者工具。"
+    />
+    <title>王猛 · 高级软件开发工程师</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #171916;
+        --muted: #666b64;
+        --line: #e4e5df;
+        --accent: #3b705b;
+        --paper: #f7f7f4;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family:
+          Inter,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: inherit;
+      }
+      .page {
+        width: min(100% - 48px, 1000px);
+        margin: 0 auto;
+      }
+      nav {
+        height: 82px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line);
+      }
+      .brand {
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 650;
+        letter-spacing: -0.02em;
+      }
+      .lang {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 8px 13px;
+        color: var(--muted);
+        background: transparent;
+        font: inherit;
+        font-size: 12px;
+        cursor: pointer;
+      }
+      main {
+        padding: 92px 0 74px;
+      }
+      .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--muted);
+        font:
+          11px/1.4 ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          monospace;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+      }
+      .eyebrow::before {
+        content: "";
+        width: 24px;
+        height: 1px;
+        background: var(--accent);
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 190px;
+        gap: 42px;
+        align-items: center;
+        margin-top: 33px;
+      }
+      h1 {
+        max-width: 690px;
+        margin: 0;
+        font-family: Georgia, "Noto Serif", serif;
+        font-size: clamp(48px, 8vw, 86px);
+        font-weight: 400;
+        line-height: 1.05;
+        letter-spacing: -0.065em;
+      }
+      .role {
+        margin: 20px 0 0;
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+      }
+      .avatar {
+        width: 164px;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        object-fit: cover;
+        background: #e6e7e2;
+        border: 1px solid var(--line);
+      }
+      .intro {
+        max-width: 650px;
+        margin: 30px 0 0;
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.9;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        margin-top: 30px;
+      }
+      .button {
+        min-height: 43px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 18px;
+        border: 1px solid var(--ink);
+        border-radius: 999px;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 550;
+        transition:
+          transform 0.18s,
+          background 0.18s;
+      }
+      .button:hover {
+        transform: translateY(-2px);
+      }
+      .button.primary {
+        color: white;
+        background: var(--ink);
+      }
+      .button.secondary {
+        border-color: var(--line);
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 650px;
+        margin-top: 66px;
+        border-top: 1px solid var(--line);
+      }
+      .stat {
+        padding: 20px 16px 0 0;
+      }
+      .stat strong {
+        display: block;
+        font-family: Georgia, "Noto Serif", serif;
+        font-size: 28px;
+        font-weight: 400;
+        letter-spacing: -0.04em;
+      }
+      .stat span {
+        display: block;
+        margin-top: 6px;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      footer {
+        padding: 20px 0 30px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      footer a {
+        text-decoration: none;
+      }
+      @media (max-width: 640px) {
+        .page {
+          width: min(100% - 36px, 1000px);
+        }
+        nav {
+          height: 68px;
+        }
+        main {
+          padding: 68px 0 56px;
+        }
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 25px;
+          margin-top: 27px;
+        }
+        .avatar {
+          grid-row: 1;
+          width: 92px;
+        }
+        h1 {
+          font-size: clamp(48px, 15vw, 72px);
+        }
+        .intro {
+          font-size: 15px;
+        }
+        .stats {
+          margin-top: 48px;
+        }
+        .stat strong {
+          font-size: 25px;
+        }
+        footer {
+          flex-direction: column;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#top">WM<span aria-hidden="true">.</span></a>
+        <button class="lang" type="button" aria-label="Switch language">
+          EN&nbsp; ↗
+        </button>
+      </nav>
+      <main id="top">
+        <div
+          class="eyebrow"
+          data-zh="全栈工程师 · 成都 / 远程"
+          data-en="Software Engineer · Chengdu / Remote"
+        >
+          全栈工程师 · 成都 / 远程
+        </div>
+        <div class="hero">
+          <div>
+            <h1 data-zh="你好，我是王猛。" data-en="Hi, I'm Alex Wang.">
+              你好，我是王猛。
+            </h1>
+            <p
+              class="role"
+              data-zh="高级软件开发工程师 · 全栈"
+              data-en="Senior Software Engineer · Full Stack"
+            >
+              高级软件开发工程师 · 全栈
+            </p>
+          </div>
+          <img
+            class="avatar"
+            src="https://github.com/zer0fire.png"
+            alt="王猛的 GitHub 头像"
+          />
+        </div>
+        <p
+          class="intro"
+          data-zh="8 年全栈工程实践，专注低代码平台、富文本编辑、Cocos 编辑器工具链与软件工程化。我喜欢把复杂需求拆解成清晰、可靠、可交付的系统。"
+          data-en="I have 8 years of frontend and full stack engineering experience, focused on low-code learning game platforms, Cocos editor tooling, and frontend infrastructure. I enjoy turning complex requirements into clear, reliable systems that ship."
+        >
+          8 年全栈工程实践，专注低代码平台、富文本编辑器、Cocos
+          编辑器工具链与前端工程化。我喜欢把复杂需求拆解成清晰、可靠、可交付的系统。
+        </p>
+        <div class="actions">
+          <a
+            class="button primary resume"
+            href="/resume/agent/agent-cn"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-zh="查看我的简历 ↗"
+            data-en="View my resume ↗"
+            >查看我的简历 ↗</a
+          >
+          <a
+            class="button secondary"
+            href="https://github.com/zer0fire"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-zh="GitHub ↗"
+            data-en="GitHub ↗"
+            >GitHub ↗</a
+          >
+          <a
+            class="button secondary"
+            href="mailto:hai@zer0fire.me"
+            data-zh="联系我 ↗"
+            data-en="Get in touch ↗"
+            >联系我 ↗</a
+          >
+        </div>
+        <!-- <div class="stats" aria-label="Highlights">
+          <div class="stat">
+            <strong>8+</strong
+            ><span
+              data-zh="年全栈经验"
+              data-en="years in frontend & full stack"
+              >年全栈经验</span
+            >
+          </div>
+          <div class="stat">
+            <strong>3</strong
+            ><span data-zh="核心平台项目" data-en="core platform projects"
+              >核心平台项目</span
+            >
+          </div>
+          <div class="stat">
+            <strong>50%</strong
+            ><span data-zh="更快定位问题" data-en="faster bug triage"
+              >更快定位问题</span
+            >
+          </div>
+        </div> -->
+      </main>
+      <footer>
+        <span>© <span id="year"></span> Wang Meng · Alex Wang</span>
+        <a href="/" target="_blank" rel="noopener noreferrer"
+          >blog.zer0fire.me ↗</a
+        >
+      </footer>
+    </div>
+    <script>
+      (() => {
+        const button = document.querySelector(".lang");
+        const content = [...document.querySelectorAll("[data-zh]")];
+        const resume = document.querySelector(".resume");
+        let language = "zh";
+        button.addEventListener("click", () => {
+          language = language === "zh" ? "en" : "zh";
+          document.documentElement.lang = language === "zh" ? "zh-CN" : "en";
+          document.title =
+            language === "zh"
+              ? "王猛 · 高级软件开发工程师"
+              : "Alex Wang · Senior Software Engineer";
+          content.forEach((element) => {
+            element.textContent = element.dataset[language];
+          });
+          button.textContent = language === "zh" ? "EN  ↗" : "中文  ↗";
+          button.setAttribute(
+            "aria-label",
+            language === "zh" ? "Switch to English" : "切换到中文",
+          );
+          resume.href =
+            language === "zh"
+              ? "/resume/agent/agent-cn"
+              : "/resume/agent/agent-en";
+        });
+        document.querySelector("#year").textContent = new Date().getFullYear();
+      })();
+    </script>
+  </body>
+</html>

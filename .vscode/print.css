@@ -1,0 +1,109 @@
+
+/* 页面设置 */
+@page {
+  size: A4;
+  margin: 20mm 18mm;
+}
+
+/* 全局排版 */
+body {
+  font-family: -apple-system, BlinkMacSystemFont,
+    "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.75;
+  color: #24292f;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* 标题 */
+h1 {
+  font-size: 26pt;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #333;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 18pt;
+  margin-top: 30px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+h3 {
+  font-size: 13pt;
+  margin-top: 22px;
+}
+
+/* 段落 */
+p {
+  margin: 10px 0;
+}
+
+/* 引用块 */
+blockquote {
+  margin: 16px 0;
+  padding: 10px 16px;
+  background: #f5f7fa;
+  border-left: 4px solid #64748b;
+  color: #475569;
+}
+
+/* 表格 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+  font-size: 9.5pt;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background: #f3f4f6;
+}
+
+/* 代码块 */
+pre {
+  padding: 14px;
+  background: #f6f8fa;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 9pt;
+  line-height: 1.5;
+}
+
+code {
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+/* 打印专用 */
+@media print {
+  body {
+    max-width: none;
+    color: #000;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  pre, blockquote, table, img {
+    break-inside: avoid;
+  }
+
+  h1, h2, h3 {
+    break-after: avoid;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
